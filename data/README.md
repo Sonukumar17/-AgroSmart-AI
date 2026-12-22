@@ -1,0 +1,10 @@
+# Dataset notes
+
+Place the required source files here:
+
+- `Crop_recommendation.csv`: 2,200-row, 22-class crop recommendation table (N, P, K, temperature, humidity, pH, rainfall, label). Included file mirror: [OPTICROP GitHub raw CSV](https://raw.githubusercontent.com/s210364-cloud/OPTICROP/main/DATASET/Crop_recommendation.csv). The commonly cited upstream is [Kaggle - Crop Recommendation Dataset](https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset). The frequently used table is an aggregation of agricultural and climate observations; its exact provenance and original license are not consistently stated on mirrors. Verify the uploader's current terms before redistribution.
+- `Crop_yield.csv`: raw district-level Indian crop production records (State_Name, District_Name, Crop_Year, Season, Crop, Area, Production). Included file mirror: [GitHub raw crop_production.csv](https://raw.githubusercontent.com/ankitaS11/Crop-Yield-Prediction-in-India-using-ML/master/crop_production.csv). The commonly cited Kaggle source is [Crop Production in India](https://www.kaggle.com/datasets/abhinand05/crop-production-in-india), whose described underlying source is the Indian Ministry of Agriculture / [data.gov.in](https://data.gov.in/catalog/agriculture-production-stock-yield). Data.gov.in datasets may be under [GODL-India](https://data.gov.in/Godl); check the individual resource's release label.
+
+Yield is calculated as reported production / cultivated area. The source's production units vary by crop and are not consistently documented. The project uses the dataset's recorded production unit per hectare and displays `source production units / ha`, not a falsely universal tonne unit. Records with non-positive/missing production or area are excluded from supervised regression. Source is historical and incomplete for some years and crops. No rows are synthetically generated.
+
+This repository attributes sources and mirrors. The inclusion of a public mirror does not by itself grant redistribution rights; retain source attribution and inspect current source terms.
